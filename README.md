@@ -8,7 +8,8 @@ Emil Hvitfeldt Keynote
 
 [Slides](https://emilhvitfeldt.github.io/talk-latinr-keynote/#/)
 
-
+# Tutoriales
+[De la idea al paquete: programá tu primer paquete de R.](https://yabellini.github.io/desarrollo_paquetes/). Yanina Bellini Saibene
 # Contribuciones
 
 ## Datos espaciales
