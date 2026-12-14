@@ -20,3 +20,10 @@ Emil Hvitfeldt Keynote
 - Interpretabilidad por prototipos en señales biomédicas: la capa de inferencia en R, Alber Ferney Montenegro Vargas, Ver resumen
 
 - Marco metodológico para meta-análisis diagnósticos con grandes corpus literarios usando R, Jennyfer Portilla Yela, José Rafael Tovar Cuevas, Diego Fernando Manotas Duque, Ver resumen
+
+
+[Crear un paquete R como infraestructura para documentos institucionales consistentes](https://jformoso.github.io/charla-latinr2026/#/muchas-gracias), Jesica Formoso - Irene Vazano
+
+[Currículo del Programa de Campeon(a|e)s de rOpenSci para el desarrollo y mantenimiento de paquetes de R](https://yabellini.github.io/presentacion_latinR2026/#/) Yanina Bellini Saibene, Maëlle Salmon, Paola Corrales, Alejandra Bellini
+
+[The AI transition and the R universe. Continuing our journey](https://jeroen.github.io/latinr2026/#/title-slide) Jeroen Ooms. 
